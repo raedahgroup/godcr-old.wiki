@@ -1,6 +1,4 @@
 Welcome to the godcr wiki!
-## Status
-You can view the status of the project on [the status page](https://github.com/raedahgroup/godcr/wiki/Status)
 ## Interfaces
 Godcr can run in any of the following interface modes:
 * [Cli (godcr or godcr --mode=cli)](https://github.com/raedahgroup/godcr/wiki/Screenshots#cli-godcr-or-godcr---modecli)
