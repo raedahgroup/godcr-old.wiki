@@ -1,4 +1,4 @@
-Godcr can run in any of the following interface modes:
+These are screenshots for each of the interface modes
 
 ### Cli (godcr or godcr --mode=cli)
 ![cli](https://user-images.githubusercontent.com/18400051/52160314-973efd80-26b3-11e9-9eed-7ba0b08f04f4.png)
