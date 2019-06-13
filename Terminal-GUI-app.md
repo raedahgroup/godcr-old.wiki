@@ -1,0 +1,1 @@
+![Terminal account page](https://user-images.githubusercontent.com/27733432/58994764-8d581300-87e9-11e9-8926-f1073811426a.png)
