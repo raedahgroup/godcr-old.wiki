@@ -21,21 +21,6 @@ Some features are either only partially implemented (:ballot_box_with_check:) or
 | stake info | cli, http, nuklear, terminal | | |
 | purchase ticket(s) | cli, http, nuklear | | terminal [(in-progress)](https://github.com/raedahgroup/godcr/pull/213) |
 
-## Interfaces
-Godcr can run in any of the following interface modes:
-
-#### Cli (`godcr` or `godcr --mode=cli`)
-![cli interface screenshot](https://user-images.githubusercontent.com/18400051/52160314-973efd80-26b3-11e9-9eed-7ba0b08f04f4.png)
-
-#### Terminal GUI app (`godcr --mode=terminal`)
-![terminal mode screenshot](https://user-images.githubusercontent.com/18400051/52159638-5fca5400-26a7-11e9-877b-54c5f092fbe1.png)
-
-#### Http web app (`godcr --mode=http`)
-![http interface screenshot](https://user-images.githubusercontent.com/18400051/52159613-019d7100-26a7-11e9-9cfc-8d044d3468f7.png)
-
-#### Native desktop app (`godcr --mode=nuklear`)
-![nuklear mode screenshot](https://user-images.githubusercontent.com/18400051/52159667-d49d8e00-26a7-11e9-9f5f-ba99cb33b4db.png)
-
 ## Known Issues
 #### Incorrect balance, history, other info (cli only)
 - Unlike in other interfaces, the cli interface does not automatically sync the blockchain before performing wallet operations.
