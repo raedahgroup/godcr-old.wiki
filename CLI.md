@@ -1,1 +1,0 @@
-![CLI mode](https://user-images.githubusercontent.com/18400051/52160314-973efd80-26b3-11e9-9eed-7ba0b08f04f4.png)
